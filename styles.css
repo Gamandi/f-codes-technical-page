@@ -1,0 +1,99 @@
+*{
+  padding:0;
+  margin:0;
+  box-sizing:border-box;
+}
+
+a{
+  text-decoration:none;
+  color:gray;
+}
+
+a:hover{
+  cursor:pointer;
+} 
+
+body{
+  font-family:sans-serif;
+}
+
+#container{
+   display: flex;
+  width: 900px;
+  margin: 0 auto;
+  height: 100vh; /* Set a specific height so the container itself can scroll */
+  border: 2px solid;
+  position: relative; /* Traps the absolute navbar inside here */
+  overflow-y: auto;   /* Allows the main content to scroll inside the box */
+}
+#navbar{
+  width:35%;
+  max-width:300px;
+  position:sticky;
+  height:50vh;
+  top:0;
+  left:0;
+}
+
+
+header {
+padding:20px 0;
+}
+#navbar header{
+  position:sticky;
+  top:0;
+  right:0;
+  padding:20px 20px;
+  background-color:white;
+  width:100%;
+}
+#main-doc{
+  width:65%;
+  position:relative;
+  top:0;
+  padding:20px;
+}
+
+h2{
+  font-weight:400;
+  font-size:1.6em
+}
+
+header{
+  font-size:1em;
+}
+
+#navbar ul{
+  overflow: auto;
+  max-height:70vh;
+}
+
+#navbar ul li{
+  padding:15px;
+  list-style:none;
+  border-top:1px gray solid;
+}
+
+#main-doc p, #main-doc ul li{
+  margin:20px 0;
+  color:rgb(56, 56, 56);
+  line-height:1.5;
+}
+
+#main-doc ul li{
+  margin-left:50px;
+}
+
+code{
+  background-color:lightgray;
+  width:100%;
+  padding:20px;
+  display:inline-block;
+}
+
+
+@media screen and (max-width:600px){
+    #navbar{
+        display:none;
+    }
+}
